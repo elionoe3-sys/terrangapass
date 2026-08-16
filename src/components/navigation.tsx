@@ -14,6 +14,7 @@ const NAV_LINKS = [
   { href: "/reserver/hebergement", label: "Hébergement" },
   { href: "/explorer", label: "Explorer" },
   { href: "/frontieres", label: "Frontières" },
+  { href: "/assistance", label: "Police & Santé" },
   { href: "/alertes", label: "Alertes" },
 ];
 

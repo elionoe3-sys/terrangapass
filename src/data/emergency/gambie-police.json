@@ -1,0 +1,140 @@
+{
+  "volet": "police_et_services_associes",
+  "pays": "Gambie",
+  "app": "Terranga Pass",
+  "version_demo": true,
+  "note": "En Gambie, l'immigration est gérée par une agence nationale autonome (Gambia Immigration Department / GID), distincte de la police, avec un siège central à Banjul plutôt que des antennes par ville identifiées en source ouverte. Il n'existe pas d'équivalent direct du 'Service d'Hygiène' sénégalais clairement documenté - cette fonction relève davantage du Ministry of Health / Environmental Health Directorate. Champs marqués 'à préciser' faute de source fiable trouvée.",
+  "derniere_maj": "2026-08-16",
+  "institution_nationale_immigration": {
+    "nom": "Gambia Immigration Department (GID)",
+    "siege": "21 OAU Boulevard / ECOWAS Avenue, Banjul",
+    "email": "info@gid.gov.gm",
+    "telephone": "à préciser - non trouvé en source ouverte fiable",
+    "role": "Passeports, visas, permis de résidence, contrôle des frontières et de l'immigration sur tout le territoire",
+    "site_web": "gid.gov.gm"
+  },
+  "institution_nationale_police": {
+    "nom": "Gambia Police Force (GPF) - Quartier Général",
+    "siege": "Police Headquarters, ECOWAS Drive/Avenue, Banjul",
+    "email": "info@police.gov.gm",
+    "telephone": "à préciser - non trouvé en source ouverte fiable",
+    "site_web": "police.gov.gm"
+  },
+  "villes": [
+    {
+      "ville": "Banjul",
+      "postes_police": [
+        {
+          "nom": "Banjul Police Station",
+          "adresse": "Police Line, Liberation Avenue, Banjul",
+          "telephone": "à préciser"
+        }
+      ],
+      "police_immigration": {
+        "nom": "Gambia Immigration Department - Siège central",
+        "adresse": "21 OAU Boulevard / ECOWAS Avenue, Banjul",
+        "telephone": "à préciser",
+        "email": "info@gid.gov.gm",
+        "role": "Passeports, visas, permis de résidence, contrôle de l'immigration"
+      },
+      "service_hygiene_sante_environnementale": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "note": "Placeholder - pas d'équivalent direct identifié du service d'hygiène sénégalais. À rechercher auprès du Ministry of Health / Environmental Health Directorate.",
+        "a_verifier": true
+      }
+    },
+    {
+      "ville": "Serrekunda",
+      "postes_police": [
+        {
+          "nom": "Senegambia Police Station",
+          "adresse": "Serrekunda",
+          "telephone": "à préciser"
+        }
+      ],
+      "police_immigration": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "note": "Placeholder - aucune antenne locale confirmée; démarches probablement centralisées à Banjul",
+        "a_verifier": true
+      },
+      "service_hygiene_sante_environnementale": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "a_verifier": true
+      }
+    },
+    {
+      "ville": "Bakau",
+      "postes_police": [
+        {
+          "nom": "Bakau Police Station",
+          "adresse": "Bakau",
+          "telephone": "à préciser"
+        }
+      ],
+      "police_immigration": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "a_verifier": true
+      },
+      "service_hygiene_sante_environnementale": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "a_verifier": true
+      }
+    },
+    {
+      "ville": "Brikama",
+      "postes_police": [
+        {
+          "nom": "Brikama Police Station",
+          "adresse": "Brikama",
+          "telephone": "+220 422 4914",
+          "note": "Numéro trouvé associé à un annuaire général de la police gambienne - à confirmer qu'il s'agit bien du poste local"
+        }
+      ],
+      "police_immigration": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "note": "Brikama est proche de la frontière sénégalaise (poste frontière de Séléti/Darsilami) - une présence de l'immigration y est probable mais non confirmée en source ouverte",
+        "a_verifier": true
+      },
+      "service_hygiene_sante_environnementale": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "a_verifier": true
+      }
+    },
+    {
+      "ville": "Sanyang",
+      "postes_police": [
+        {
+          "nom": "Sanyang Police Station",
+          "adresse": "Sanyang",
+          "telephone": "à préciser"
+        }
+      ],
+      "police_immigration": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "a_verifier": true
+      },
+      "service_hygiene_sante_environnementale": {
+        "nom": "À compléter",
+        "adresse": "à préciser",
+        "telephone": "à préciser",
+        "a_verifier": true
+      }
+    }
+  ]
+}

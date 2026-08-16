@@ -1,0 +1,132 @@
+{
+  "volet": "police_et_services_associes",
+  "app": "Terranga Pass",
+  "version_demo": true,
+  "note": "Commissariats et postes de police par ville, incluant la Police de l'Immigration (Police des Étrangers et des Titres de Voyage) et le Service d'Hygiène. Données démo à vérifier avant mise en production.",
+  "derniere_maj": "2026-08-16",
+  "villes": [
+    {
+      "ville": "Dakar",
+      "commissariats": [
+        {
+          "nom": "Commissariat Central de Dakar (Hôtel de Police)",
+          "adresse": "Rue Docteur Thèze x Thiong, Dakar",
+          "telephone": "33 823 25 29",
+          "telephone_alternatif": "33 841 33 42"
+        },
+        {
+          "nom": "Sûreté Urbaine",
+          "adresse": "Avenue Malick Sy, Dakar",
+          "telephone": "33 823 74 89"
+        },
+        {
+          "nom": "Commissariat du Plateau",
+          "adresse": "10, rue Foche x Galliéni, Dakar",
+          "telephone": "33 822 29 76",
+          "telephone_alternatif": "33 821 80 25"
+        },
+        {
+          "nom": "Commissariat de Rebeuss",
+          "adresse": "Rue Ambroise x Marsat, Dakar",
+          "telephone": "33 822 08 18",
+          "telephone_alternatif": "33 842 35 78"
+        },
+        {
+          "nom": "Commissariat de Bel-Air",
+          "adresse": "Boulevard du Centenaire, Place Bakou, Dakar",
+          "telephone": "33 832 54 19"
+        },
+        {
+          "nom": "Commissariat de Médina",
+          "adresse": "Avenue Cheikh Anta Diop, après Hôpital Abass Ndao, Dakar",
+          "telephone": "33 821 55 18",
+          "telephone_alternatif": "33 821 80 35"
+        },
+        {
+          "nom": "Commissariat du Point E",
+          "adresse": "Rue 4 x B, Point E, Dakar",
+          "telephone": "33 824 76 73"
+        },
+        {
+          "nom": "Commissariat de Dieuppeul",
+          "adresse": "Allées Khalifa Ababacar Sy, Dakar",
+          "telephone": "33 824 26 27"
+        },
+        {
+          "nom": "Poste de police de Grand Yoff",
+          "adresse": "Près du marché de Grand Yoff, Dakar",
+          "telephone": "33 869 41 83",
+          "telephone_alternatif": "33 827 96 82"
+        },
+        {
+          "nom": "Commissariat des Parcelles Assainies",
+          "adresse": "Unité 22, Route Nationale, Dakar",
+          "telephone": "33 879 21 33"
+        },
+        {
+          "nom": "Commissariat de Pikine",
+          "adresse": "Tally Boumak, Pikine",
+          "telephone": "33 879 11 87"
+        },
+        {
+          "nom": "Commissariat Central de Guédiawaye",
+          "adresse": "Médina Gounass, Guédiawaye",
+          "telephone": "33 837 02 19"
+        },
+        {
+          "nom": "Commissariat de Rufisque",
+          "adresse": "Boulevard Maurice Guèye, Rufisque",
+          "telephone": "33 839 86 75"
+        }
+      ],
+      "police_immigration": {
+        "nom": "Direction de la Police des Étrangers et des Titres de Voyage",
+        "adresse": "Square Sicap Dieuppeul 3, Allées Sérigne Ababacar Sy, Dakar",
+        "telephone": "33 869 30 01",
+        "telephone_alternatif": "33 864 51 26",
+        "role": "Gestion des titres de séjour, cartes d'identité étrangers, visas, contrôle de l'immigration"
+      },
+      "service_hygiene": {
+        "nom": "Brigade Régionale du Service d'Hygiène de Dakar",
+        "adresse": "à confirmer",
+        "telephone": "à confirmer",
+        "note": "Placeholder - je n'ai pas trouvé de contact direct fiable en source ouverte. Rattaché à la Préfecture de Dakar / Ministère de la Santé (Service National de l'Hygiène). À obtenir directement auprès de la Préfecture de Dakar avant mise en prod.",
+        "role": "Contrôle sanitaire des marchés, salubrité publique, lutte anti-vectorielle (moustiques), inspection des établissements"
+      }
+    },
+    {
+      "ville": "Thiès",
+      "commissariats": [
+        {
+          "nom": "Police Centrale de Thiès",
+          "adresse": "Thiès",
+          "telephone": "77 529 02 30"
+        },
+        {
+          "nom": "Commissariat Central de Thiès",
+          "adresse": "Thiès",
+          "telephone": "33 949 12 19",
+          "note": "Numéro à confirmer - sources divergentes selon l'année de publication"
+        },
+        {
+          "nom": "Brigade de Gendarmerie de Thiès",
+          "adresse": "Thiès",
+          "telephone": "77 819 85 83"
+        }
+      ],
+      "police_immigration": {
+        "nom": "Poste de la Police des Étrangers et des Titres de Voyage de Thiès",
+        "adresse": "à confirmer",
+        "telephone": "à confirmer",
+        "note": "Placeholder - je n'ai pas trouvé de contact direct fiable en source ouverte pour une antenne à Thiès. La démarche peut nécessiter de se référer à la Direction centrale à Dakar. À vérifier auprès de la Préfecture de Thiès avant mise en prod.",
+        "role": "Gestion des titres de séjour, cartes d'identité étrangers, contrôle de l'immigration"
+      },
+      "service_hygiene": {
+        "nom": "Service d'Hygiène de Thiès",
+        "adresse": "Thiès",
+        "telephone": "33 951 11 34",
+        "role": "Contrôle sanitaire, salubrité publique, inspection des établissements"
+      }
+    }
+  ]
+}

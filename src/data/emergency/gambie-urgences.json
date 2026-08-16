@@ -1,0 +1,97 @@
+{
+  "volet": "urgences",
+  "pays": "Gambie",
+  "app": "Terranga Pass",
+  "version_demo": true,
+  "note": "Les sources publiques divergent légèrement sur les numéros courts gambiens (systèmes anciens vs plus récents coexistent). Les deux jeux de numéros trouvés sont indiqués ci-dessous - à confirmer avant mise en prod.",
+  "derniere_maj": "2026-08-16",
+  "numeros_courts_nationaux": {
+    "jeu_1_sources_recentes": [
+      { "service": "Police", "numero": "117" },
+      { "service": "Ambulance", "numero": "116" },
+      { "service": "Pompiers", "numero": "118" },
+      { "service": "Police (alternatif)", "numero": "112" },
+      { "service": "Urgence électricité (NAWEC)", "numero": "124" },
+      { "service": "Urgence eau (NAWEC)", "numero": "125" }
+    ],
+    "jeu_2_sources_plus_anciennes": [
+      { "service": "Ambulance", "numero": "16" },
+      { "service": "Pompiers", "numero": "18" },
+      { "service": "Police", "numero": "17" }
+    ],
+    "note_importante": "Un témoignage d'expatrié rapporte que ces numéros courts ne sont pas toujours fiables en pratique (délais, moyens limités des services publics). Pour une urgence médicale, il est souvent recommandé d'appeler directement une clinique privée ou un service d'ambulance dédié plutôt que le numéro générique."
+  },
+  "service_ambulance_gratuit": {
+    "nom": "Service d'ambulance gratuit (Kanifing Municipality)",
+    "numero_comium": "1919",
+    "numero_autres_operateurs": "8701919",
+    "operateurs_couverts": "Africell, Q-Cell, Gamcel, Comium",
+    "zone_couverte": "Bakau, Kotu, Manjang, Kololi, Kanifing, Fajara, Old Jeshwang, Serrekunda",
+    "base": "Ambulances stationnées au poste de police de Kotu",
+    "lance_le": "2 décembre 2025"
+  },
+  "urgences_medicales_par_ville": [
+    {
+      "ville": "Banjul",
+      "contacts": [
+        {
+          "nom": "Royal Victoria Teaching Hospital (EFSTH) - urgences",
+          "telephone": "+220 422 8223"
+        },
+        {
+          "nom": "Ambassade des États-Unis - urgence après heures",
+          "telephone": "+220 437 2856 (poste 2466)",
+          "note": "Pour ressortissants américains uniquement"
+        }
+      ]
+    },
+    {
+      "ville": "Serrekunda",
+      "contacts": [
+        {
+          "nom": "Jammeh Foundation for Peace Hospital",
+          "telephone": "+220 437 7330"
+        },
+        {
+          "nom": "Sharab Hospital",
+          "telephone": "+220 330 0100"
+        }
+      ]
+    },
+    {
+      "ville": "Bakau",
+      "contacts": [
+        {
+          "nom": "Ambulance gratuite Kanifing (Comium)",
+          "telephone": "1919"
+        },
+        {
+          "nom": "Clinique Atlantic Road",
+          "telephone": "+220 449 5442"
+        }
+      ]
+    },
+    {
+      "ville": "Brikama",
+      "contacts": [
+        {
+          "nom": "Brikama Health Clinic",
+          "telephone": "à préciser"
+        }
+      ]
+    },
+    {
+      "ville": "Kololi",
+      "contacts": [
+        {
+          "nom": "Bijilo Medical Centre - urgences",
+          "telephone": "+220 998 0371"
+        },
+        {
+          "nom": "Africmed Gambia (avec ambulance locale)",
+          "telephone": "+220 446 5359"
+        }
+      ]
+    }
+  ]
+}

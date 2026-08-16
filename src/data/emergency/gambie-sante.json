@@ -1,0 +1,236 @@
+{
+  "volet": "sante",
+  "pays": "Gambie",
+  "app": "Terranga Pass",
+  "version_demo": true,
+  "note": "Données démo compilées via recherche web pour un échantillon de 5 grandes villes de Gambie. Adresses/numéros à vérifier avant mise en production. Format téléphone local: +220 suivi de 7 chiffres.",
+  "derniere_maj": "2026-08-16",
+  "villes": [
+    {
+      "ville": "Banjul",
+      "etablissements": [
+        {
+          "type": "hopital",
+          "nom": "Royal Victoria Teaching Hospital (Edward Francis Small Teaching Hospital, EFSTH)",
+          "adresse": "Independence Drive, PO Box 1515, Banjul",
+          "telephone": "+220 422 8223",
+          "telephone_alternatif": "+220 422 8224 / 422 8225 / 422 8226"
+        },
+        {
+          "type": "clinique",
+          "nom": "Sharab Hospital Ltd",
+          "adresse": "Behind Election House, Kanifing Layout, Banjul",
+          "telephone": "+220 330 0100"
+        },
+        {
+          "type": "medecin_generaliste",
+          "nom": "Polyclinic (Immunizations) - Independence Drive",
+          "adresse": "Independence Drive, Banjul",
+          "telephone": "+220 422 8224",
+          "horaires": "8h-15h lun-jeu, 8h-12h vendredi"
+        },
+        {
+          "type": "dentiste",
+          "nom": "À compléter",
+          "adresse": "à préciser",
+          "telephone": "à préciser",
+          "note": "Placeholder - pas de dentiste confirmé trouvé pour Banjul centre"
+        }
+      ],
+      "pharmacies": [
+        {
+          "nom": "Banjul Pharmacy",
+          "adresse": "Banjul",
+          "telephone": "+220 422 5705"
+        },
+        {
+          "nom": "Banjul Pharmacy - Westfield Junction",
+          "adresse": "Westfield Junction",
+          "telephone": "+220 439 3344"
+        }
+      ]
+    },
+    {
+      "ville": "Serrekunda",
+      "etablissements": [
+        {
+          "type": "hopital",
+          "nom": "Jammeh Foundation for Peace Hospital (Bundung)",
+          "adresse": "93 Kombo Sillah Drive, Churchill's Town, Serrekunda, PO Box 1494, Banjul",
+          "telephone": "+220 437 7330",
+          "telephone_alternatif": "+220 996 2974"
+        },
+        {
+          "type": "clinique",
+          "nom": "Serekunda Polyclinic / Serekunda Hospital",
+          "adresse": "Serrekunda",
+          "telephone": "à préciser",
+          "note": "Numéro direct non confirmé en source ouverte"
+        },
+        {
+          "type": "medecin_generaliste",
+          "nom": "Dr. Ayo Palmer - The Westfield Clinic",
+          "adresse": "54 Kombo Sillah Highway, Westfield Junction, Serrekunda",
+          "telephone": "+220 439 2213",
+          "telephone_alternatif": "+220 333 718"
+        },
+        {
+          "type": "dentiste",
+          "nom": "À compléter",
+          "adresse": "à préciser",
+          "telephone": "à préciser",
+          "note": "Placeholder - à rechercher"
+        }
+      ],
+      "pharmacies": [
+        {
+          "nom": "Banjul Pharmacy - Latrikunda",
+          "adresse": "Latrikunda, Serrekunda",
+          "telephone": "+220 437 9333"
+        },
+        {
+          "nom": "Pharmacare Drug Store",
+          "adresse": "Beside Right Choice Supermarket, Kairaba Avenue, Serrekunda",
+          "telephone": "à préciser"
+        }
+      ]
+    },
+    {
+      "ville": "Bakau",
+      "etablissements": [
+        {
+          "type": "hopital",
+          "nom": "Bakau Health Center",
+          "adresse": "Bakau",
+          "telephone": "à préciser",
+          "note": "Centre de santé public, ~100 lits"
+        },
+        {
+          "type": "clinique",
+          "nom": "Clinique - Bakau, Atlantic Road (face au Haut-Commissariat britannique)",
+          "adresse": "Atlantic Road, Bakau",
+          "telephone": "+220 449 5442",
+          "telephone_alternatif": "+220 449 5444",
+          "horaires": "Consultations sans rendez-vous dès 8h30"
+        },
+        {
+          "type": "medecin_generaliste",
+          "nom": "À compléter",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        },
+        {
+          "type": "dentiste",
+          "nom": "À compléter",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        }
+      ],
+      "pharmacies": [
+        {
+          "nom": "À compléter - Pharmacie Bakau centre",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        },
+        {
+          "nom": "À compléter - Pharmacie Atlantic Road",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        }
+      ]
+    },
+    {
+      "ville": "Brikama",
+      "etablissements": [
+        {
+          "type": "hopital",
+          "nom": "Brikama Health Clinic (Major Health Centre)",
+          "adresse": "Brikama",
+          "telephone": "à préciser",
+          "note": "Dessert Brikama et villages environnants"
+        },
+        {
+          "type": "clinique",
+          "nom": "Medicare Clinic",
+          "adresse": "Brufut (proche Brikama)",
+          "telephone": "+220 248 2459"
+        },
+        {
+          "type": "medecin_generaliste",
+          "nom": "À compléter",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        },
+        {
+          "type": "dentiste",
+          "nom": "À compléter",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        }
+      ],
+      "pharmacies": [
+        {
+          "nom": "À compléter - Pharmacie Brikama centre",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        },
+        {
+          "nom": "À compléter - Pharmacie Brikama marché",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        }
+      ]
+    },
+    {
+      "ville": "Kololi (Kanifing/Senegambia)",
+      "etablissements": [
+        {
+          "type": "hopital",
+          "nom": "Bijilo Medical Centre / Hospital (BMC)",
+          "adresse": "Bertil Harding Highway, Kanifing Municipality, PO Box 3349, Serrekunda",
+          "telephone": "+220 998 0371",
+          "telephone_alternatif": "+220 666 5555"
+        },
+        {
+          "type": "clinique",
+          "nom": "Africmed Gambia Ltd",
+          "adresse": "Senegambia Junction, Kololi, Kombo Coastal Highway, KSMD, PO Box 746, Banjul",
+          "telephone": "+220 446 5359",
+          "telephone_alternatif": "+220 773 9415",
+          "note": "Laboratoire, radiologie, service d'ambulance local"
+        },
+        {
+          "type": "medecin_generaliste",
+          "nom": "Dr Omar Jagne",
+          "adresse": "Senegambia Junction, Kombo Coastal Highway, Kololi",
+          "telephone": "+220 446 5359",
+          "telephone_alternatif": "+220 773 9415"
+        },
+        {
+          "type": "dentiste",
+          "nom": "À compléter",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        }
+      ],
+      "pharmacies": [
+        {
+          "nom": "Innovarx Global Health",
+          "adresse": "à préciser",
+          "telephone": "+220 286 6200",
+          "telephone_alternatif": "+220 386 6200"
+        },
+        {
+          "nom": "À compléter - Pharmacie Senegambia/Kololi",
+          "adresse": "à préciser",
+          "telephone": "à préciser"
+        }
+      ]
+    }
+  ],
+  "pharmacies_de_garde": {
+    "description": "Contrairement au Sénégal, je n'ai pas trouvé de système national de garde par rotation hebdomadaire clairement documenté en Gambie. La couverture nocturne/dominicale semble reposer davantage sur les hôpitaux publics (urgences) et cliniques privées avec service continu, plutôt que sur une rotation formelle des pharmacies.",
+    "recommandation": "Vérifier directement auprès du Pharmacy Council of The Gambia ou du Ministry of Health avant de modéliser une doctrine de garde dans l'app.",
+    "a_verifier": true
+  }
+}

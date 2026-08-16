@@ -1,0 +1,117 @@
+{
+  "volet": "urgences",
+  "app": "Terranga Pass",
+  "version_demo": true,
+  "note": "Numéros d'urgence nationaux, valables sur tout le territoire sénégalais, gratuits depuis fixe et mobile (Orange, Free, Expresso).",
+  "derniere_maj": "2026-08-16",
+  "numeros_courts_nationaux": [
+    {
+      "service": "Police Secours",
+      "numero": "17",
+      "description": "Vol, agression, accident, ou toute situation nécessitant l'intervention des forces de l'ordre"
+    },
+    {
+      "service": "SAMU (urgences médicales)",
+      "numero": "1515",
+      "numero_alternatif": "15",
+      "description": "Service d'Aide Médicale Urgente : régulation des urgences médicales, coordination des ambulances, orientation vers les structures de santé adaptées, disponible 24h/24 7j/7"
+    },
+    {
+      "service": "Sapeurs-Pompiers",
+      "numero": "18",
+      "description": "Incendies, accidents avec blessés, secours routier"
+    },
+    {
+      "service": "Gendarmerie Nationale",
+      "numero": "800 00 20 20",
+      "description": "Ligne verte nationale de la gendarmerie"
+    }
+  ],
+  "numeros_specialises_nationaux": [
+    {
+      "service": "Enfance en danger",
+      "numero": "119"
+    },
+    {
+      "service": "Violences conjugales / faites aux femmes (numéro vert MSAS)",
+      "numero": "800 00 50 50"
+    },
+    {
+      "service": "SAMU Social",
+      "numero": "115"
+    },
+    {
+      "service": "Groupe Intervention Rapide (Gendarmerie)",
+      "numero": "77 529 01 52"
+    },
+    {
+      "service": "Chef Brigade Accidents (Gendarmerie)",
+      "numero": "77 529 01 03"
+    },
+    {
+      "service": "Signalement racket policier",
+      "numero": "33 821 24 31"
+    },
+    {
+      "service": "Numéro vert AJS (Association des Juristes Sénégalaises)",
+      "numero": "800 805 805"
+    }
+  ],
+  "urgences_medicales_par_ville": [
+    {
+      "ville": "Dakar",
+      "contacts": [
+        {
+          "nom": "SAMU Dakar",
+          "telephone": "33 824 24 18"
+        },
+        {
+          "nom": "SOS Médecin",
+          "telephone": "33 889 15 15"
+        },
+        {
+          "nom": "Hôpital Principal de Dakar",
+          "telephone": "33 839 50 50"
+        },
+        {
+          "nom": "Hôpital Général de Grand Yoff",
+          "telephone": "33 869 49 50"
+        },
+        {
+          "nom": "Hôpital Le Dantec",
+          "telephone": "33 889 38 00"
+        },
+        {
+          "nom": "Hôpital Fann",
+          "telephone": "33 825 19 30"
+        }
+      ]
+    },
+    {
+      "ville": "Thiès",
+      "contacts": [
+        {
+          "nom": "Urgences Hôpital Régional de Thiès",
+          "telephone": "33 951 11 26",
+          "telephone_alternatif": "77 746 98 58"
+        },
+        {
+          "nom": "Médecin Chef District 10ème Thiès (Dr Faye)",
+          "telephone": "77 650 00 33"
+        },
+        {
+          "nom": "Sapeurs-Pompiers Thiès",
+          "telephone": "33 952 00 74"
+        },
+        {
+          "nom": "Hôpital Saint Jean de Dieu",
+          "telephone": "33 939 57 67"
+        },
+        {
+          "nom": "Brigade Gendarmerie Thiès",
+          "telephone": "77 819 85 83"
+        }
+      ]
+    }
+  ]
+}

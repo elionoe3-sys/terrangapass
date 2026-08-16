@@ -1,0 +1,123 @@
+{
+  "volet": "sante",
+  "app": "Terranga Pass",
+  "version_demo": true,
+  "note": "Données démo compilées via recherche web pour un échantillon de grandes villes du Sénégal. Adresses/numéros à vérifier avant mise en production - ils changent régulièrement, notamment pour les pharmacies.",
+  "derniere_maj": "2026-08-16",
+  "villes": [
+    {
+      "ville": "Dakar",
+      "etablissements": [
+        {
+          "type": "hopital",
+          "nom": "Hôpital Général de Grand Yoff",
+          "adresse": "Grand Yoff, Dakar",
+          "telephone": "33 869 49 50"
+        },
+        {
+          "type": "clinique",
+          "nom": "Clinique des Mamelles",
+          "adresse": "Route de Ngor, Almadies/Ngor, Dakar",
+          "telephone": "33 869 13 13"
+        },
+        {
+          "type": "dentiste",
+          "nom": "Clinique Dentaire Internationale",
+          "adresse": "68 Avenue Lamine Guèye x Faidherbe, Dakar",
+          "telephone": "33 822 14 29"
+        },
+        {
+          "type": "dentiste",
+          "nom": "Clinique Dentaire Saint Dominique",
+          "adresse": "Avenue Cheikh Anta Diop Km 1, Immeuble Barsalam, Dakar",
+          "telephone": "33 821 47 89"
+        },
+        {
+          "type": "medecin_generaliste",
+          "nom": "Dr Salif Baldé",
+          "adresse": "Hôpital Général de Grand Yoff, Dakar",
+          "telephone": "33 869 49 50"
+        }
+      ],
+      "pharmacies": [
+        {
+          "nom": "À compléter - Pharmacie secteur Plateau/Sicap",
+          "adresse": "à préciser selon quartier",
+          "telephone": "à préciser",
+          "note": "Placeholder - à remplacer par une pharmacie réelle confirmée avant mise en prod"
+        },
+        {
+          "nom": "À compléter - Pharmacie secteur Almadies/Parcelles",
+          "adresse": "à préciser selon quartier",
+          "telephone": "à préciser",
+          "note": "Placeholder - à remplacer par une pharmacie réelle confirmée avant mise en prod"
+        }
+      ]
+    },
+    {
+      "ville": "Thiès",
+      "etablissements": [
+        {
+          "type": "hopital",
+          "nom": "Hôpital Régional El Hadji Amadou Sakhir Ndiéguène (CHRASNT)",
+          "adresse": "Cité Universitaire, Thiès",
+          "telephone": "33 951 11 82",
+          "telephone_urgences": "33 951 11 26 / 77 746 98 58"
+        },
+        {
+          "type": "hopital",
+          "nom": "Hôpital Saint Jean de Dieu",
+          "adresse": "Quartier Diakhao, BP 43A, Thiès",
+          "telephone": "33 939 57 67"
+        },
+        {
+          "type": "clinique",
+          "nom": "Clinique Sagesse",
+          "adresse": "Quartier Carrière, Thiès",
+          "telephone": "à préciser"
+        },
+        {
+          "type": "dentiste",
+          "nom": "Dr Ely Wade",
+          "adresse": "290, Carrière, à côté EFI, face place Agora, Thiès",
+          "telephone": "à compléter"
+        },
+        {
+          "type": "medecin_generaliste",
+          "nom": "Médecin chef District 10ème Thiès (Dr Faye)",
+          "adresse": "District sanitaire, Thiès",
+          "telephone": "77 650 00 33"
+        }
+      ],
+      "pharmacies": [
+        {
+          "nom": "Pharmacie Sainte Marie",
+          "adresse": "Fahu Keur Naarby, arrêt Djakarta, Thiès",
+          "telephone": "33 951 13 43"
+        },
+        {
+          "nom": "Pharmacie Téranga",
+          "adresse": "Quartier Carrière, en face Clinique Sagesse, Thiès",
+          "telephone": "33 951 26 27"
+        }
+      ]
+    }
+  ],
+  "pharmacies_de_garde": {
+    "description": "Le mécanisme est fixe et réglementé (arrêté ministériel du 16 août 2005), mais la liste des pharmacies de garde change chaque semaine par rotation. Pour la démo, il est recommandé de modéliser le concept plutôt que des données figées.",
+    "regles": {
+      "horaires_normaux_dakar": "7h/8h - 23h",
+      "horaires_normaux_autres_villes": "7h/8h - 21h",
+      "garde_couvre": "Nuit (21h-8h), dimanches et jours fériés, 24h/24 pendant la semaine de garde",
+      "rotation": "hebdomadaire, par secteur geographique",
+      "organisateur": "Ordre des Pharmaciens du Sénégal + Syndicat des pharmaciens",
+      "comment_savoir": "Affichage sur la porte de la pharmacie la plus proche, numéro vert de l'Ordre des Pharmaciens, ou groupes WhatsApp de quartier",
+      "majoration_tarifaire": "Une majoration réglementée peut s'appliquer pendant la garde"
+    },
+    "modele_suggere_pour_app": {
+      "champ_pharmacie": "est_de_garde (boolean)",
+      "champ_periode": "garde_semaine_debut (date), garde_semaine_fin (date)",
+      "usage": "Permet d'illustrer la rotation même sans connexion aux données temps réel de l'Ordre des Pharmaciens"
+    }
+  }
+}
