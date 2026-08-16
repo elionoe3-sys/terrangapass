@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette inspirée du Sénégal — vert profond, or, accent terracotta, sable */
+  --color-forest-50: #f0f7f3;
+  --color-forest-100: #dcebe1;
+  --color-forest-200: #bbd8c6;
+  --color-forest-300: #8fbfa3;
+  --color-forest-400: #5fa07e;
+  --color-forest-500: #3d8262;
+  --color-forest-600: #2b684e;
+  --color-forest-700: #215440;
+  --color-forest-800: #1a4233;
+  --color-forest-900: #123128;
+  --color-forest-950: #0a211b;
+
+  --color-gold-50: #fdf9ec;
+  --color-gold-100: #faf0d0;
+  --color-gold-200: #f4df9e;
+  --color-gold-300: #eecb67;
+  --color-gold-400: #e8b83d;
+  --color-gold-500: #d9a522;
+  --color-gold-600: #bc8417;
+  --color-gold-700: #966316;
+  --color-gold-800: #7a4f18;
+  --color-gold-900: #684219;
+
+  --color-coral-50: #fdf3f1;
+  --color-coral-100: #fbe4e0;
+  --color-coral-200: #f7c9c2;
+  --color-coral-300: #f0a49b;
+  --color-coral-400: #e47a6d;
+  --color-coral-500: #d44c3e;
+  --color-coral-600: #be3b2e;
+  --color-coral-700: #9e2f25;
+  --color-coral-800: #822a22;
+  --color-coral-900: #6d2721;
+
+  --color-sand-50: #faf7f0;
+  --color-sand-100: #f5efe2;
+  --color-sand-200: #eadfc8;
+  --color-sand-300: #dccaa7;
+  --color-sand-400: #cdb284;
+  --color-sand-500: #be9a62;
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --shadow-soft: 0 1px 2px rgb(10 33 27 / 0.05), 0 8px 24px -10px rgb(10 33 27 / 0.14);
+  --shadow-lift: 0 2px 4px rgb(10 33 27 / 0.06), 0 18px 44px -14px rgb(10 33 27 / 0.22);
+
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade-in: fade-in 0.8s ease both;
+  --animate-pulse-soft: pulse-soft 2.4s ease-in-out infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes pulse-soft {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.45;
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-sand-50);
+  color: var(--color-forest-950);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--color-gold-200);
+  color: var(--color-forest-950);
+}
+
+/* ------------------------------------------------------------------ */
+/* Motifs géométriques africains très subtils                          */
+/* ------------------------------------------------------------------ */
+
+.bg-pattern-diamond-dark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cg fill='none' stroke='%23e8b83d' stroke-opacity='0.09'%3E%3Cpath d='M18 4 L32 18 L18 32 L4 18 Z'/%3E%3Ccircle cx='18' cy='18' r='1.2' fill='%23e8b83d' fill-opacity='0.14' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 36px 36px;
+}
+
+.bg-pattern-diamond-light {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cg fill='none' stroke='%231a4233' stroke-opacity='0.06'%3E%3Cpath d='M18 4 L32 18 L18 32 L4 18 Z'/%3E%3Ccircle cx='18' cy='18' r='1.2' fill='%231a4233' fill-opacity='0.08' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 36px 36px;
+}
+
+.bg-pattern-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgb(232 184 61 / 0.05) 0px,
+    rgb(232 184 61 / 0.05) 1px,
+    transparent 1px,
+    transparent 14px
+  );
+}
+
+/* Séparateur ornemental */
+.ornament {
+  position: relative;
+  height: 14px;
+  width: 90px;
+}
+.ornament::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold-400), transparent);
+}
+.ornament::after {
+  content: "◆";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  font-size: 9px;
+  color: var(--color-gold-500);
+  line-height: 14px;
+  background: transparent;
+}
+
+/* Barre de progression douce */
+.progress-fill {
+  transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Cartes */
+.card-lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.card-lift:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lift);
+}
+
+/* Scrollbar fine */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-forest-300) transparent;
+}
+
+/* Sécurité zone basse mobile (bottom nav) */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
